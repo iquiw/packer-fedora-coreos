@@ -1,6 +1,6 @@
 {
-  "iso_url": "https://builds.coreos.fedoraproject.org/prod/streams/stable/builds/45.20261030.3.1/x86_64/fedora-coreos-45.20261030.3.1-live-iso.x86_64.iso",
-  "iso_checksum": "89172c8f99eb3a9f699027d68077918c107b0fd24999404553267170bea2d844",
+  "iso_url": "https://builds.coreos.fedoraproject.org/prod/streams/stable/builds/45.20261118.3.1/x86_64/fedora-coreos-45.20261118.3.1-live-iso.x86_64.iso",
+  "iso_checksum": "2a6efcefac71ad27a0b5be2c6b35adece8ce975321346e041eaa45f40692cade",
   "ignition_url": "https://raw.githubusercontent.com/iquiw/packer-fedora-coreos/master/ignition.cfg",
-  "raw_url": "https://builds.coreos.fedoraproject.org/prod/streams/stable/builds/45.20261030.3.1/x86_64/fedora-coreos-45.20261030.3.1-metal.x86_64.raw.xz"
+  "raw_url": "https://builds.coreos.fedoraproject.org/prod/streams/stable/builds/45.20261118.3.1/x86_64/fedora-coreos-45.20261118.3.1-metal.x86_64.raw.xz"
 }
